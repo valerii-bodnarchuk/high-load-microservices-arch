@@ -1,0 +1,12 @@
+{
+  "name": "kairos-mono",
+  "private": true,
+  "workspaces": ["services/*", "packages/*"],
+  "scripts": {
+    "dev:api": "npm run dev -w @kairos/api-service",
+    "dev:auth": "npm run dev -w @kairos/auth-service",
+    "build": "npm run build -w @kairos/api-service && npm run build -w @kairos/auth-service",
+    "start:api": "npm run start -w @kairos/api-service",
+    "start:auth": "npm run start -w @kairos/auth-service"
+  }
+}
